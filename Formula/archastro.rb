@@ -1,7 +1,7 @@
 class Archastro < Formula
   desc "ArchAstro developer platform CLI"
   homepage "https://github.com/ArchAstro/archastro-cli"
-  version "0.61.2"
+  version "0.62.0"
   license "MIT"
 
   livecheck do
@@ -11,25 +11,25 @@ class Archastro < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/ArchAstro/archastro-cli/releases/download/v0.61.2/archastro-darwin-arm64.tar.gz"
-      sha256 "7cd29ea20e731787a898ae7d1952428e05ca5e5f0456031bf0249416dbb47016"
+      url "https://github.com/ArchAstro/archastro-cli/releases/download/v0.62.0/archastro-darwin-arm64.tar.gz"
+      sha256 "2cc1acf7d5b885dfde4044a6eb23fd9d961bae92ae42fc3412d4a2b7973085e6"
     end
 
     on_intel do
-      url "https://github.com/ArchAstro/archastro-cli/releases/download/v0.61.2/archastro-darwin-x64.tar.gz"
-      sha256 "6a9d5289853fa94a45af100aba2e8ffc9a4d983ea44287b1a49921bf4427bd3b"
+      url "https://github.com/ArchAstro/archastro-cli/releases/download/v0.62.0/archastro-darwin-x64.tar.gz"
+      sha256 "72d4e8916fd47eb8424c8af0d58cbc76a7cad4452fa7e92dca82c2c4f7b14ce7"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/ArchAstro/archastro-cli/releases/download/v0.61.2/archastro-linux-arm64.tar.gz"
-      sha256 "a3e9c532e5647bda9ab8788bf652665f488d7b3ffe42ad0b49707118f0c8923e"
+      url "https://github.com/ArchAstro/archastro-cli/releases/download/v0.62.0/archastro-linux-arm64.tar.gz"
+      sha256 "62648ae7633e7a8b12d9309872e137486e56aea114b8c799e36a77ffa820e90e"
     end
 
     on_intel do
-      url "https://github.com/ArchAstro/archastro-cli/releases/download/v0.61.2/archastro-linux-x64.tar.gz"
-      sha256 "6e219b098c730335b3fdd7c3077e547c994d836c09d34dff969d13a8a335c60a"
+      url "https://github.com/ArchAstro/archastro-cli/releases/download/v0.62.0/archastro-linux-x64.tar.gz"
+      sha256 "1f57cc82be37081dfd3782940fc2f6419c0739686a5c238cd187d8a603ce12fb"
     end
   end
 
