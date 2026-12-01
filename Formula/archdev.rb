@@ -1,7 +1,7 @@
 class Archdev < Formula
   desc "CLI for building and running with ArchDev"
   homepage "https://github.com/ArchAstro/archdev"
-  version "0.62.15"
+  version "0.62.16"
   license "MIT"
 
   livecheck do
@@ -11,23 +11,23 @@ class Archdev < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/ArchAstro/archdev/releases/download/v0.62.15/archdev-darwin-arm64.tar.gz"
-      sha256 "0cd0717fc13f90c8a973c4bf787038be0df58f73c21fb9e8f414ca023a304946"
+      url "https://github.com/ArchAstro/archdev/releases/download/v0.62.16/archdev-darwin-arm64.tar.gz"
+      sha256 "72616e7c32abb8371a16f4e002ea61ff98fb62fb1df24f0b12c3e292d9d7ac59"
     end
     on_intel do
-      url "https://github.com/ArchAstro/archdev/releases/download/v0.62.15/archdev-darwin-x64.tar.gz"
-      sha256 "f19c4f9e01419f7ebe6953185bd4d7aa1b96e0969944ab026f6c9fd2a859fc8e"
+      url "https://github.com/ArchAstro/archdev/releases/download/v0.62.16/archdev-darwin-x64.tar.gz"
+      sha256 "6ae8e9ebb39620498a04528610cef6dce907fe537478bd13f9311a8eb4654b7d"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/ArchAstro/archdev/releases/download/v0.62.15/archdev-linux-arm64.tar.gz"
-      sha256 "cc036afb0ba7a0c749f75b5bac240faa22a46e11481414bbfe08c4a79791cef6"
+      url "https://github.com/ArchAstro/archdev/releases/download/v0.62.16/archdev-linux-arm64.tar.gz"
+      sha256 "e7e7f8d747b6171db2de3f5dbd508d75dd76439b00d9687caface0bb29b79c78"
     end
     on_intel do
-      url "https://github.com/ArchAstro/archdev/releases/download/v0.62.15/archdev-linux-x64.tar.gz"
-      sha256 "5100ca01428dba4ba7bb66ed5fb8f72bc3091e80af880ac4b3d609136381bc2a"
+      url "https://github.com/ArchAstro/archdev/releases/download/v0.62.16/archdev-linux-x64.tar.gz"
+      sha256 "e0eb2a70ddcca8f0375e881cfba013c4fbf4907850a492720c4c1bd731ec449b"
     end
   end
 
