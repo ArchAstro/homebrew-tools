@@ -1,7 +1,7 @@
 class Archagent < Formula
   desc "ArchAstro agent platform CLI (org mode)"
   homepage "https://github.com/ArchAstro/archastro-cli"
-  version "0.62.1"
+  version "0.63.0"
   license "MIT"
 
   livecheck do
@@ -11,25 +11,25 @@ class Archagent < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/ArchAstro/archastro-cli/releases/download/v0.62.1/archagent-darwin-arm64.tar.gz"
-      sha256 "06f9b703bc47b729d8c05323bdf895a35ace42469195c7d9deea6c0acc12cafd"
+      url "https://github.com/ArchAstro/archastro-cli/releases/download/v0.63.0/archagent-darwin-arm64.tar.gz"
+      sha256 "ebfc2473627d92b486847a6c418826c0c12bcfe6eb9d61db95e8b606c2fa616e"
     end
 
     on_intel do
-      url "https://github.com/ArchAstro/archastro-cli/releases/download/v0.62.1/archagent-darwin-x64.tar.gz"
-      sha256 "f4f649c52f617946db23ee4d500f3daaca36078b2ba111dbf93e84c5b7e5288c"
+      url "https://github.com/ArchAstro/archastro-cli/releases/download/v0.63.0/archagent-darwin-x64.tar.gz"
+      sha256 "44ecf17fafb4132d99cb4bce0860388ecdf5033f0672af2fa40e4b45398ee9b8"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/ArchAstro/archastro-cli/releases/download/v0.62.1/archagent-linux-arm64.tar.gz"
-      sha256 "6497f6e637855397aa8ad248c4c48766b9d9e6dff403fe4882fb4bcf902badd0"
+      url "https://github.com/ArchAstro/archastro-cli/releases/download/v0.63.0/archagent-linux-arm64.tar.gz"
+      sha256 "58a6739613941f40c035a6bc4d07f135567084416d49b82b6ef741c832a6f461"
     end
 
     on_intel do
-      url "https://github.com/ArchAstro/archastro-cli/releases/download/v0.62.1/archagent-linux-x64.tar.gz"
-      sha256 "988c5ea039ddcae1959fdf42e4bc0fc008aca444617be8b98800eb1cb81ec794"
+      url "https://github.com/ArchAstro/archastro-cli/releases/download/v0.63.0/archagent-linux-x64.tar.gz"
+      sha256 "85af01ec5886c7fcc00e28e76ec25526f414bf48ba273b145f7d79e20efb54bc"
     end
   end
 
